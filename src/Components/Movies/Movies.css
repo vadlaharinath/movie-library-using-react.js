@@ -1,0 +1,32 @@
+button{
+    padding:5px;
+    border-radius:5px;
+    background-color: skyblue;
+    border: none;
+    margin:5px;
+    cursor: pointer;
+}
+img {
+  width: 25rem;
+  height: 30rem;
+  min-width: 10rem;
+  max-height: 30rem;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  transition: all 0.3s linear;
+}
+img:hover{
+    transform: scale(1.1);
+}
+#year{
+    font-size: 1.5rem;
+    color: grey;
+    margin-left: 110px;
+}
+/* .heading{
+    margin: 20px 0;
+} */
+.title{
+    margin:10px 0;
+    font-size: 2rem;
+}

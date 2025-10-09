@@ -1,0 +1,22 @@
+.heading{
+    text-align:center;
+    margin:20px 0;
+}
+.heading-below {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; 
+  width: 100%;
+  font-size: 1.5rem;
+}
+.back-home{
+    margin:20px;
+    font-size:20px;
+    text-align:right;
+    cursor: pointer;
+}
+.back-home:hover{
+    color: chocolate;
+
+}
